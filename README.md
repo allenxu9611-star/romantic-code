@@ -1,23 +1,35 @@
-# 冬日来信 · Romantic Code
+# 冬日来信 · Romantic Code V3
 
-双星相遇、圣诞亮灯、零点烟花。三段可以改写祝福的网页动画，每段 14 秒。
+两颗星画完一颗心，银河落进水晶球，跨年钟声敲出 2027。想直接送给朋友，可以下载配乐视频。想把名字写进画面，选对应的网页文件。
 
-![三款动画预览](preview.jpg)
+![双星告白、银河圣诞水晶球和 2027 跨年烟花的成片截图](preview.jpg)
 
-| 作品 | 带音乐的竖屏视频 | 封面 |
+| 作品 | 配乐视频 | 网页源码与封面 |
 | --- | --- | --- |
-| 双星告白 | [下载 MP4](https://raw.githubusercontent.com/allenxu9611-star/romantic-code/HEAD/heart.mp4) | [查看图片](heart.jpg) |
-| 圣诞水晶球 | [下载 MP4](https://raw.githubusercontent.com/allenxu9611-star/romantic-code/HEAD/snow.mp4) | [查看图片](snow.jpg) |
-| 2027 跨年烟花 | [下载 MP4](https://raw.githubusercontent.com/allenxu9611-star/romantic-code/HEAD/midnight.mp4) | [查看图片](midnight.jpg) |
+| 双星告白 · 这次，不撤回了 | [下载 MP4 · 16 秒](https://raw.githubusercontent.com/allenxu9611-star/romantic-code/main/heart.mp4) | [heart.html](heart.html) · [封面](heart.jpg) |
+| 银河圣诞水晶球 · 偷走银河，送给你 | [下载 MP4 · 20 秒](https://raw.githubusercontent.com/allenxu9611-star/romantic-code/main/snow.mp4) | [snow.html](snow.html) · [封面](snow.jpg) |
+| 2027 跨年烟花 · 零点的邀请 | [下载 MP4 · 16 秒](https://raw.githubusercontent.com/allenxu9611-star/romantic-code/main/midnight.mp4) | [midnight.html](midnight.html) · [封面](midnight.jpg) |
 
-## 做一张自己的动画贺卡
+## 改成你的专属贺卡
 
-下载 [index.html](index.html) 的原始文件，用浏览器打开。轻点画面切换作品。网页动画无声，无需安装依赖，下载后可以离线播放。
+1. 点开表里的 HTML 文件，在 GitHub 文件页选择 **Download raw file**，保存到电脑。用支持 WebGL 的浏览器打开，轻点画面重播。
+2. 用文本编辑器打开文件，找到开头的 `const BLESSING`，修改双引号里的文字。保存为 UTF-8，刷新网页即可看到新文案。
+3. 想一次看完三款，单独下载 [index.html](index.html) 即可。轻点画面切换，开头的 `words` 数组按表格顺序存放三句文案。
 
-用文本编辑器打开文件，在开头的 words 数组里修改开场、标题和落款，保存后刷新浏览器。每行对应上表中的一款作品。已导出的视频不会随网页修改而改变。
+网页内嵌 Three.js，可离线播放。网页动画无声，修改文字不会改变已导出的 MP4。视频规格为 1080 × 1920、30 帧每秒。
 
-## 复制给豆包
+## 发给豆包的改字指令
 
-把下载的 index.html 一起发给豆包，再复制下面这段话，换成你想要的作品和祝福。
+把你选的 HTML 文件连同对应的一句话发给豆包，把示例名字或地点换成自己的。
 
-> 请根据我提供的 HTML 文件，只保留“双星告白”动画。保留原来的配色、粒子运动、倒影和时间轴。把标题换成“阿梨，我喜欢你”，结尾改成“周六一起去看海吗？”。请直接给出可离线播放的完整单文件 HTML，适配手机竖屏，并告诉我如何保存和打开。
+**双星告白**
+
+> 请编辑我上传的 heart.html，把开头 BLESSING 的值改成“小雨，我喜欢你”。保留双星轨迹、心跳和原有时间轴，返回可离线打开的完整 HTML 文件。
+
+**银河圣诞水晶球**
+
+> 请编辑我上传的 snow.html，把开头 BLESSING 的值改成“小雨，送你一整条银河。”。保留树顶星芒、光轨和最后的水晶球，返回可离线打开的完整 HTML 文件。
+
+**2027 跨年烟花**
+
+> 请编辑我上传的 midnight.html，把开头 BLESSING 的值改成“新年第一面，江边见好吗？”。保留倒计时、烟花与配色，返回可离线打开的完整 HTML 文件。
